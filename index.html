@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculette Mauricette • Pro UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Calculette Mauricette</h1>
+        <p>Inspirée par <a href="https://calculettemauricette.net/" target="_blank">calculettemauricette.net</a></p>
+    </header>
+
+    <main class="calculator-container">
+
+        <!-- Tab navigation -->
+        <div class="tabs">
+            <button class="tab active" data-tool="calc">Calculatrice</button>
+            <button class="tab" data-tool="percent">Pourcentage</button>
+            <button class="tab" data-tool="time">Heures → Décimal</button>
+        </div>
+
+        <!-- Calculator Tool -->
+        <section id="calc" class="tool active">
+            <input type="text" id="calcDisplay" placeholder="0" readonly>
+            <div class="grid-buttons">
+                <button>7</button><button>8</button><button>9</button><button>÷</button>
+                <button>4</button><button>5</button><button>6</button><button>×</button>
+                <button>1</button><button>2</button><button>3</button><button>−</button>
+                <button>0</button><button>.</button><button>=</button><button>+</button>
+                <button class="clear">C</button>
+            </div>
+        </section>
+
+        <!-- Percentage Tool -->
+        <section id="percent" class="tool">
+            <input type="number" id="percentInput" placeholder="Entrez un nombre">
+            <button id="percentBtn">Convertir en %</button>
+            <p id="percentResult" class="result"></p>
+        </section>
+
+        <!-- Time-to-Decimal Tool -->
+        <section id="time" class="tool">
+            <input type="text" id="timeInput" placeholder="HH:MM (e.g., 7:30)">
+            <button id="timeBtn">Convertir</button>
+            <p id="timeResult" class="result"></p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
